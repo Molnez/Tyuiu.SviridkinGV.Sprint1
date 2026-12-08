@@ -19,4 +19,9 @@
     <Project Path="Tyuiu.SviridkinGV.Sprint1.Task3.V16.Test/Tyuiu.SviridkinGV.Sprint1.Task3.V16.Test.csproj" />
     <Project Path="Tyuiu.SviridkinGV.Sprint1.Task3.V16/Tyuiu.SviridkinGV.Sprint1.Task3.V16.csproj" />
   </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.SviridkinGV.Sprint1.Task4.V18.Lib/Tyuiu.SviridkinGV.Sprint1.Task4.V18.Lib.csproj" />
+    <Project Path="Tyuiu.SviridkinGV.Sprint1.Task4.V18.Test/Tyuiu.SviridkinGV.Sprint1.Task4.V18.Test.csproj" />
+    <Project Path="Tyuiu.SviridkinGV.Sprint1.Task4.V18/Tyuiu.SviridkinGV.Sprint1.Task4.V18.csproj" />
+  </Folder>
 </Solution>
